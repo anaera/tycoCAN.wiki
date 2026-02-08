@@ -1,8 +1,8 @@
-Welcome to the tycoCAN wiki!
+# Welcome to the tycoCAN wiki!
 
-PIC16F1825
+## PIC16F1825
 
-          | VDD     VSS |
+         | VDD     VSS |
 PIN_OUT1  | RA5     RA0 |  PIN_INP1
 PIN_OUT2  | RA4     RA1 |  PIN_INP2
 INT_RxD   | RA3     RA2 |  PIN_INP3
