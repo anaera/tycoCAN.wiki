@@ -1,10 +1,11 @@
 Welcome to the tycoCAN wiki!
+
 PIC16F1825
 
           | VDD     VSS |
-PIN_OUT1  | RA5     RA0 |  PIN_INP1 
+PIN_OUT1  | RA5     RA0 |  PIN_INP1
 PIN_OUT2  | RA4     RA1 |  PIN_INP2
-INT_RxD   | RA3     RA2 |  PIN_INP3 BOTTON control
+INT_RxD   | RA3     RA2 |  PIN_INP3
 RxD_CAN   | RC5     RC0 |  SCL_I2C
 TxD_CAN   | RC4     RC1 |  SDA_I2C
 PIN_PWM   | RC3     RC2 | PIN_OUT3
