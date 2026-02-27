@@ -1,26 +1,21 @@
-1000[] = {{ .num = 0, .type = T_SUB(INTEGER8, RO), .value = &device_type}};
 
-1001[] = {{ .num = 0, .type = T_SUB(INTEGER8, RO), .value = &error_register}};
-
-1008[] = {{ .num = 0, .type = T_SUB(INTEGER8, RO), .value = &hard_version}};
-
-1009[] = {{ .num = 0, .type = T_SUB(INTEGER8, RO), .value = &soft_version}};
-
-1014[] = {{ .num = 0, .type = T_SUB(INTEGER8, RW), .value = &emcy}};
-
-1017[] = {{ .num = 0, .type = T_SUB(INTEGER16, RW), .value = &srvHBT.waitTime}};               //период HBT
-
-1800[] = {{ .num = 0, .type = T_SUB(INTEGER16, RW), .value = &srvSYNC.waitTime},               // период сихронизации PDO0
-
-	  {.num = 1, .type = T_SUB(INTEGER8, RW), .value = &ctlSYNC}};                          //режимы сихронизации PDO0
-
-1f80[] = {{ .num = 0, .type = T_SUB(INTEGER8, RO), .value = &state_node},
-
-	  {.num = 1, .type = T_SUB(INTEGER8, RO), .value = &state_prev}};
-
-2000[] = {{ .num = 0, .type = T_SUB(INTEGER16, RW), .value = &dutyPWM} // заполнение PWM
-
-};
-2001[] = {{ .num = 0, .type = T_SUB(FUN_EXEC, RW), .value = &fun_val}};
-
-2002[] = {{ .num = 0, .type = T_SUB(EPP_RW16, RW), .value = &epp.adr_val}};
+# Таблица каталога объектов CANOPEN
+Индекс|Субиндекс|Тап данных|Данные|Описание
+:--:|:--:|:--:|:--:|:--:
+1000|0|(INTEGER8,RO)|device_type|
+1001|0|(INTEGER8,RO)|error_register|
+1008|0|INTEGER8, RO|hard_version|
+1009|0|INTEGER8, RO|soft_version|
+1014|0|INTEGER8, RW|emcy|
+1017|0|INTEGER16, RW|srvHBT.waitTime|период HBT
+1800|0|INTEGER16, RW|srvSYNC.waitTime|период сихронизации PDO0
+.|1|INTEGER8, RW|ctlSYNC|режимы сихронизации PDO0
+1f80|0|INTEGER8, RO|state_node|Текущее состояние устройства
+.|1|INTEGER8, RO|state_prev|;Предыдущее состояние устройства
+2000|0|INTEGER16, RW|dutyPWM|заполнение PWM
+.|1|INTEGER8, RW |smoothPWM|скорость изменения
+2001|0|INTEGER8, RW|temperture|температура датчика 0
+.|1|INTEGER8, RW |set_temp|целевая температура
+.|2|INTEGER8, RW |gst_temp|температурный гистерезис
+2100|0|FUN_EXEC, RW|fun_val | Принять код и выполнить комманду
+2101|0|EPP_RW16, RW|epp.adr_val| Прочитать.Записать данные в EEPROM
