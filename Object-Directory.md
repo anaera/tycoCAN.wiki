@@ -17,5 +17,6 @@
 2001|0|INTEGER8, RW|temperture|температура датчика 0
 .|1|INTEGER8, RW |set_temp|целевая температура
 .|2|INTEGER8, RW |gst_temp|температурный гистерезис
+.|3|INTEGER8, RW |pin_temp|номер пина управления
 2100|0|FUN_EXEC, RW|fun_val | Принять код и выполнить комманду
 2101|0|EPP_RW16, RW|epp.adr_val| Прочитать.Записать данные в EEPROM
